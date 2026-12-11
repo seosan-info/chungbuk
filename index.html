@@ -304,6 +304,9 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
    (지역 허브는 카드가 많아 화면 가운데에 두지만, 충북은 3장이라 위쪽에 모아야 깔끔하다) */
 @media(min-width:900px){
   main{padding-top:18px}
+  /* 지역이 3곳뿐이라 PC에서는 카드 아래 빈 공간이 크게 남는다
+     → 내용 높이만큼만 차지하게 두어 권역 이동 버튼이 바로 아래에 붙게 한다. */
+  main{flex:0 0 auto}
 }
 
 /* ── 홈 화면에 추가 안내 모달 ─────────────────────────── */
