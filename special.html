@@ -183,6 +183,7 @@ footer p.fn{margin-top:8px;font-size:11px;color:#98a19b}
       .replace(/12\.19~1\.5/g, h[4])
       .replace(/12월\s*19일\s*~\s*1월\s*5일/g, h[5])
       .replace(/12월\s*27일\s*~\s*1월\s*5일/g, h[5])
+      .replace(/연말\s*특집/g, h[3] + ' 특집')
       .replace(/연말 공연·축제/g, h[3] + ' 공연·축제');
   }
   function walk(el){
@@ -196,7 +197,7 @@ footer p.fn{margin-top:8px;font-size:11px;color:#98a19b}
       if (r !== v) nodes[i].nodeValue = r;
     }
   }
-  var SEL = 'h1,.lead,.tag,.tb-t,.tb-chip,.hero-kicker,.kick,header.hero,header.se-hero,.se-hero,.hero,header.top .site,.fine,.topbar';
+  var SEL = 'h1,.lead,.tag,.tb-t,.tb-chip,.hero-kicker,.kick,header.hero,header.se-hero,.se-hero,.hero,header.top .site,.fine,.topbar,#regions .sec-h,#regions .sec-sub,#regions .desc,#regions .links a';
   var els = document.querySelectorAll(SEL);
   for (var i = 0; i < els.length; i++) walk(els[i]);
   var panels = document.querySelectorAll('.hx-panel');
